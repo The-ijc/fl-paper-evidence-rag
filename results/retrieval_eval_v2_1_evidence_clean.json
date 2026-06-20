@@ -1,0 +1,514 @@
+{
+  "top_k": 3,
+  "index_version": "v2_1_evidence_clean",
+  "index_path": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\fl_papers_v2_evidence_clean.faiss",
+  "historical_inputs": {
+    "v1": "D:\\PythonProject3\\FL-LLM\\results\\retrieval_eval_top3.json",
+    "v2": "D:\\PythonProject3\\FL-LLM\\results\\retrieval_eval_v2_comparison.json"
+  },
+  "metrics": {
+    "v1_vector_history": {
+      "hit_count": 6,
+      "total_cases": 10,
+      "hit_rate": 0.6
+    },
+    "v2_title_aware_vector_history": {
+      "hit_count": 7,
+      "total_cases": 10,
+      "hit_rate": 0.7
+    },
+    "v2_1_evidence_clean_hybrid": {
+      "hit_count": 10,
+      "total_cases": 10,
+      "hit_rate": 1.0
+    }
+  },
+  "records": [
+    {
+      "id": "R01",
+      "question": "FedAvg 的核心聚合思想是什么？",
+      "expected_source_keywords": [
+        "fedavg"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "01_FedAvg_McMahan2017.pdf",
+          "page": 5,
+          "score": 0.824,
+          "chunk_id": "01_FedAvg_McMahan2017_p005_c02",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedavg",
+          "semantic_rank": 7,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "01_FedAvg_McMahan2017.pdf",
+          "page": 6,
+          "score": 0.8226,
+          "chunk_id": "01_FedAvg_McMahan2017_p006_c01",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedavg",
+          "semantic_rank": 9,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 3,
+          "score": 0.8367,
+          "chunk_id": "05_FedBN_Li2021_p003_c05",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "question": "FedProx 为什么能够缓解 Non-IID 数据下的 client drift？",
+      "expected_source_keywords": [
+        "fedprox"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "02_FedProx_Li2020.pdf",
+          "page": 9,
+          "score": 0.8649,
+          "chunk_id": "02_FedProx_Li2020_p009_c03",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedprox",
+          "semantic_rank": 11,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "02_FedProx_Li2020.pdf",
+          "page": 3,
+          "score": 0.8645,
+          "chunk_id": "02_FedProx_Li2020_p003_c03",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedprox",
+          "semantic_rank": 13,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 1,
+          "score": 0.889,
+          "chunk_id": "05_FedBN_Li2021_p001_c04",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "question": "SCAFFOLD 中控制变量的作用是什么？",
+      "expected_source_keywords": [
+        "scaffold"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+          "page": 9,
+          "score": 0.8473,
+          "chunk_id": "03_SCAFFOLD_Karimireddy2020_p009_c01",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "scaffold",
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+          "page": 5,
+          "score": 0.8472,
+          "chunk_id": "03_SCAFFOLD_Karimireddy2020_p005_c02",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "scaffold",
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 11,
+          "score": 0.8185,
+          "chunk_id": "09_FedAsync_Xie2020_p011_c02",
+          "selection_reason": "diversity_fill",
+          "matched_algorithm": null,
+          "semantic_rank": 23,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "question": "FedNova 主要解决客户端本地训练步数不一致导致的什么问题？",
+      "expected_source_keywords": [
+        "fednova"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 8,
+          "score": 0.8493,
+          "chunk_id": "04_FedNova_Wang2020_p008_c05",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fednova",
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 8,
+          "score": 0.8466,
+          "chunk_id": "04_FedNova_Wang2020_p008_c03",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fednova",
+          "semantic_rank": 3,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 6,
+          "score": 0.8479,
+          "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "question": "FedBN 为什么不聚合 Batch Normalization 参数？",
+      "expected_source_keywords": [
+        "fedbn"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 3,
+          "score": 0.8701,
+          "chunk_id": "05_FedBN_Li2021_p003_c03",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedbn",
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 9,
+          "score": 0.8654,
+          "chunk_id": "05_FedBN_Li2021_p009_c04",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedbn",
+          "semantic_rank": 3,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 6,
+          "score": 0.8664,
+          "chunk_id": "08_FedDF_Lin2020_p006_c04",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "question": "Ditto 如何兼顾全局共享知识和客户端个性化？",
+      "expected_source_keywords": [
+        "ditto"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "06_Ditto_Li2021.pdf",
+          "page": 1,
+          "score": 0.866,
+          "chunk_id": "06_Ditto_Li2021_p001_c05",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "ditto",
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "06_Ditto_Li2021.pdf",
+          "page": 1,
+          "score": 0.8524,
+          "chunk_id": "06_Ditto_Li2021_p001_c01",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "ditto",
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+          "page": 3,
+          "score": 0.8318,
+          "chunk_id": "13_FedLLM_Survey_Yao2024_p003_c01",
+          "selection_reason": "diversity_fill",
+          "matched_algorithm": null,
+          "semantic_rank": 19,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "question": "FedProto 为什么使用类别原型进行通信？",
+      "expected_source_keywords": [
+        "fedproto"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "07_FedProto_Tan2022.pdf",
+          "page": 1,
+          "score": 0.8477,
+          "chunk_id": "07_FedProto_Tan2022_p001_c02",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedproto",
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "07_FedProto_Tan2022.pdf",
+          "page": 4,
+          "score": 0.8448,
+          "chunk_id": "07_FedProto_Tan2022_p004_c01",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedproto",
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "11_FDLoRA_Qi2024.pdf",
+          "page": 8,
+          "score": 0.8356,
+          "chunk_id": "11_FDLoRA_Qi2024_p008_c01",
+          "selection_reason": "diversity_fill",
+          "matched_algorithm": null,
+          "semantic_rank": 8,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "question": "FedDF 如何利用知识蒸馏聚合客户端模型？",
+      "expected_source_keywords": [
+        "feddf"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 7,
+          "score": 0.8547,
+          "chunk_id": "08_FedDF_Lin2020_p007_c04",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "feddf",
+          "semantic_rank": 3,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 2,
+          "score": 0.8545,
+          "chunk_id": "08_FedDF_Lin2020_p002_c02",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "feddf",
+          "semantic_rank": 4,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "11_FDLoRA_Qi2024.pdf",
+          "page": 11,
+          "score": 0.8587,
+          "chunk_id": "11_FDLoRA_Qi2024_p011_c05",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "question": "FedAsync 中的 staleness 为什么会影响模型更新？",
+      "expected_source_keywords": [
+        "fedasync"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 6,
+          "score": 0.8753,
+          "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedasync",
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 5,
+          "score": 0.8599,
+          "chunk_id": "09_FedAsync_Xie2020_p005_c03",
+          "selection_reason": "direct_algorithm_source",
+          "matched_algorithm": "fedasync",
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "10_FL_Survey_Kairouz2021.pdf",
+          "page": 81,
+          "score": 0.847,
+          "chunk_id": "10_FL_Survey_Kairouz2021_p081_c03",
+          "selection_reason": "diversity_fill",
+          "matched_algorithm": null,
+          "semantic_rank": 7,
+          "has_garbage_marker": false
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "question": "联邦学习中的统计异质性通常包含哪些类型？",
+      "expected_source_keywords": [
+        "kairouz"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "10_FL_Survey_Kairouz2021.pdf",
+          "page": 19,
+          "score": 0.8694,
+          "chunk_id": "10_FL_Survey_Kairouz2021_p019_c02",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 1,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "06_Ditto_Li2021.pdf",
+          "page": 6,
+          "score": 0.8625,
+          "chunk_id": "06_Ditto_Li2021_p006_c01",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 2,
+          "has_garbage_marker": false
+        },
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 1,
+          "score": 0.8608,
+          "chunk_id": "05_FedBN_Li2021_p001_c04",
+          "selection_reason": "semantic",
+          "matched_algorithm": null,
+          "semantic_rank": 3,
+          "has_garbage_marker": false
+        }
+      ]
+    }
+  ],
+  "garbage_check": {
+    "patterns": [
+      "<latexit",
+      "sha1_base64",
+      "/uni000"
+    ],
+    "garbage_result_count": 0
+  },
+  "multi_algorithm_check": {
+    "question": "如果检索证据同时出现 FedProx 和 FedBN，回答如何缓解 Non-IID 时应该如何处理证据冲突？",
+    "contains_fedprox_direct_source": true,
+    "contains_fedbn_direct_source": true,
+    "contains_both_direct_sources": true,
+    "sources": [
+      {
+        "source_file": "02_FedProx_Li2020.pdf",
+        "page": 1,
+        "score": 0.8627,
+        "chunk_id": "02_FedProx_Li2020_p001_c06",
+        "selection_reason": "direct_algorithm_source",
+        "matched_algorithm": "fedprox",
+        "semantic_rank": 9,
+        "has_garbage_marker": false
+      },
+      {
+        "source_file": "05_FedBN_Li2021.pdf",
+        "page": 1,
+        "score": 0.8814,
+        "chunk_id": "05_FedBN_Li2021_p001_c04",
+        "selection_reason": "direct_algorithm_source",
+        "matched_algorithm": "fedbn",
+        "semantic_rank": 1,
+        "has_garbage_marker": false
+      },
+      {
+        "source_file": "10_FL_Survey_Kairouz2021.pdf",
+        "page": 25,
+        "score": 0.8697,
+        "chunk_id": "10_FL_Survey_Kairouz2021_p025_c03",
+        "selection_reason": "diversity_fill",
+        "matched_algorithm": null,
+        "semantic_rank": 4,
+        "has_garbage_marker": false
+      }
+    ]
+  },
+  "security_aggregation_check": {
+    "question": "当前知识库是否足以回答 FedAvg 在生产系统中的安全聚合协议细节？",
+    "evidence_status": "insufficient",
+    "sources": [
+      {
+        "source_file": "01_FedAvg_McMahan2017.pdf",
+        "page": 6,
+        "score": 0.8472,
+        "chunk_id": "01_FedAvg_McMahan2017_p006_c01",
+        "selection_reason": "direct_algorithm_source",
+        "matched_algorithm": "fedavg",
+        "semantic_rank": 2,
+        "has_garbage_marker": false
+      },
+      {
+        "source_file": "01_FedAvg_McMahan2017.pdf",
+        "page": 7,
+        "score": 0.8411,
+        "chunk_id": "01_FedAvg_McMahan2017_p007_c03",
+        "selection_reason": "direct_algorithm_source",
+        "matched_algorithm": "fedavg",
+        "semantic_rank": 7,
+        "has_garbage_marker": false
+      },
+      {
+        "source_file": "09_FedAsync_Xie2020.pdf",
+        "page": 6,
+        "score": 0.8474,
+        "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+        "selection_reason": "semantic",
+        "matched_algorithm": null,
+        "semantic_rank": 1,
+        "has_garbage_marker": false
+      }
+    ]
+  },
+  "fedprox_route_check": {
+    "question": "FedProx 为什么能够缓解 Non-IID 数据下的 client drift？",
+    "route": "concept"
+  }
+}

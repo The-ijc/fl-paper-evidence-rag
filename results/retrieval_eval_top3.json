@@ -1,0 +1,258 @@
+{
+  "top_k": 3,
+  "total_cases": 10,
+  "hit_count": 6,
+  "hit_rate": 0.6,
+  "records": [
+    {
+      "id": "R01",
+      "question": "FedAvg 的核心聚合思想是什么？",
+      "expected_source_keywords": [
+        "fedavg"
+      ],
+      "hit_at_top_k": false,
+      "retrieved_sources": [
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 3,
+          "score": 0.8402
+        },
+        {
+          "source_file": "11_FDLoRA_Qi2024.pdf",
+          "page": 8,
+          "score": 0.8347
+        },
+        {
+          "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+          "page": 1,
+          "score": 0.8293
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "question": "FedProx 为什么能够缓解 Non-IID 数据下的 client drift？",
+      "expected_source_keywords": [
+        "fedprox"
+      ],
+      "hit_at_top_k": false,
+      "retrieved_sources": [
+        {
+          "source_file": "10_FL_Survey_Kairouz2021.pdf",
+          "page": 25,
+          "score": 0.8604
+        },
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 1,
+          "score": 0.8531
+        },
+        {
+          "source_file": "10_FL_Survey_Kairouz2021.pdf",
+          "page": 21,
+          "score": 0.849
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "question": "SCAFFOLD 中控制变量的作用是什么？",
+      "expected_source_keywords": [
+        "scaffold"
+      ],
+      "hit_at_top_k": false,
+      "retrieved_sources": [
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 2,
+          "score": 0.8375
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 5,
+          "score": 0.8367
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 11,
+          "score": 0.836
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "question": "FedNova 主要解决客户端本地训练步数不一致导致的什么问题？",
+      "expected_source_keywords": [
+        "fednova"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 2,
+          "score": 0.8463
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 10,
+          "score": 0.8443
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 5,
+          "score": 0.8441
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "question": "FedBN 为什么不聚合 Batch Normalization 参数？",
+      "expected_source_keywords": [
+        "fedbn"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 3,
+          "score": 0.8698
+        },
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 6,
+          "score": 0.868
+        },
+        {
+          "source_file": "05_FedBN_Li2021.pdf",
+          "page": 9,
+          "score": 0.8663
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "question": "Ditto 如何兼顾全局共享知识和客户端个性化？",
+      "expected_source_keywords": [
+        "ditto"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+          "page": 1,
+          "score": 0.8483
+        },
+        {
+          "source_file": "06_Ditto_Li2021.pdf",
+          "page": 8,
+          "score": 0.8447
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 2,
+          "score": 0.8428
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "question": "FedProto 为什么使用类别原型进行通信？",
+      "expected_source_keywords": [
+        "fedproto"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "07_FedProto_Tan2022.pdf",
+          "page": 3,
+          "score": 0.8417
+        },
+        {
+          "source_file": "11_FDLoRA_Qi2024.pdf",
+          "page": 8,
+          "score": 0.8389
+        },
+        {
+          "source_file": "04_FedNova_Wang2020.pdf",
+          "page": 2,
+          "score": 0.8369
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "question": "FedDF 如何利用知识蒸馏聚合客户端模型？",
+      "expected_source_keywords": [
+        "feddf"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 11,
+          "score": 0.8616
+        },
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 13,
+          "score": 0.8579
+        },
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 3,
+          "score": 0.8577
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "question": "FedAsync 中的 staleness 为什么会影响模型更新？",
+      "expected_source_keywords": [
+        "fedasync"
+      ],
+      "hit_at_top_k": true,
+      "retrieved_sources": [
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 5,
+          "score": 0.8748
+        },
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 6,
+          "score": 0.8626
+        },
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 5,
+          "score": 0.8599
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "question": "联邦学习中的统计异质性通常包含哪些类型？",
+      "expected_source_keywords": [
+        "kairouz"
+      ],
+      "hit_at_top_k": false,
+      "retrieved_sources": [
+        {
+          "source_file": "09_FedAsync_Xie2020.pdf",
+          "page": 5,
+          "score": 0.8323
+        },
+        {
+          "source_file": "11_FDLoRA_Qi2024.pdf",
+          "page": 8,
+          "score": 0.8312
+        },
+        {
+          "source_file": "08_FedDF_Lin2020.pdf",
+          "page": 13,
+          "score": 0.8293
+        }
+      ]
+    }
+  ]
+}

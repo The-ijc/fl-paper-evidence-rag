@@ -1,0 +1,45 @@
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# User-provided papers and rebuildable vector artifacts.
+data/knowledge/raw/*.pdf
+data/knowledge/raw/**/*.pdf
+data/knowledge/processed/*.faiss
+data/knowledge/processed/*metadata.jsonl
+data/knowledge/processed/chunks*.jsonl
+
+# Local model/training artifacts can be large.
+adapters/
+# Local IDE and local experiment artifacts
+.idea/
+adapters/
+
+# Local SFT datasets; this repository focuses on evidence-first RAG
+data/formal/
+data/fl_sft_seed.jsonl
+
+# Local generated answer-level evaluation artifacts
+results/rag_answer_eval_predictions.jsonl
+results/rag_answer_eval_manual_score_template.md
+# Local IDE and local experiment artifacts
+.idea/
+adapters/
+
+# Local SFT datasets; this repository focuses on evidence-first RAG
+data/formal/
+data/fl_sft_seed.jsonl
+
+# Local generated answer-level evaluation artifacts
+results/rag_answer_eval_predictions.jsonl
+results/rag_answer_eval_manual_score_template.md
+
+# Raw local paper corpus and helper files are not published
+data/knowledge/raw/*

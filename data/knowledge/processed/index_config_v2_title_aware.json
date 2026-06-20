@@ -1,0 +1,10 @@
+{
+  "index_version": "v2_title_aware",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_input": "source_stem + source_file + page + text",
+  "embedding_dimension": 384,
+  "vector_count": 1102,
+  "similarity": "cosine_similarity",
+  "faiss_index_type": "IndexFlatIP",
+  "chunk_source": "chunks.jsonl"
+}

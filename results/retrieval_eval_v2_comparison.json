@@ -1,0 +1,970 @@
+{
+  "top_k": 3,
+  "note": "V2 hybrid includes title-aware embeddings, query expansion for statistical heterogeneity, and rule-based reranking for direct algorithm sources. It should not be compared as pure vector retrieval.",
+  "legacy_v1_result_preserved": "D:\\PythonProject3\\FL-LLM\\results\\retrieval_eval_top3.json",
+  "paths": {
+    "v1_index": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\fl_papers.faiss",
+    "v1_metadata": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\fl_papers_metadata.jsonl",
+    "v2_index": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\fl_papers_v2_title_aware.faiss",
+    "v2_metadata": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\fl_papers_v2_title_aware_metadata.jsonl"
+  },
+  "metrics": {
+    "v1_vector": {
+      "hit_count": 6,
+      "total_cases": 10,
+      "hit_rate": 0.6
+    },
+    "v2_title_aware_vector": {
+      "hit_count": 7,
+      "total_cases": 10,
+      "hit_rate": 0.7
+    },
+    "v2_hybrid": {
+      "hit_count": 10,
+      "total_cases": 10,
+      "hit_rate": 1.0
+    }
+  },
+  "records": [
+    {
+      "id": "R01",
+      "question": "FedAvg 的核心聚合思想是什么？",
+      "expected_source_keywords": [
+        "fedavg"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 3,
+            "score": 0.8402,
+            "chunk_id": "05_FedBN_Li2021_p003_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "11_FDLoRA_Qi2024.pdf",
+            "page": 8,
+            "score": 0.8347,
+            "chunk_id": "11_FDLoRA_Qi2024_p008_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+            "page": 1,
+            "score": 0.8293,
+            "chunk_id": "13_FedLLM_Survey_Yao2024_p001_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 3,
+            "score": 0.8367,
+            "chunk_id": "05_FedBN_Li2021_p003_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8347,
+            "chunk_id": "04_FedNova_Wang2020_p005_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8327,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "01_FedAvg_McMahan2017.pdf",
+            "page": 5,
+            "score": 0.824,
+            "chunk_id": "01_FedAvg_McMahan2017_p005_c02",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 16
+          },
+          {
+            "source_file": "01_FedAvg_McMahan2017.pdf",
+            "page": 6,
+            "score": 0.8226,
+            "chunk_id": "01_FedAvg_McMahan2017_p006_c01",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 20
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 3,
+            "score": 0.8367,
+            "chunk_id": "05_FedBN_Li2021_p003_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R02",
+      "question": "FedProx 为什么能够缓解 Non-IID 数据下的 client drift？",
+      "expected_source_keywords": [
+        "fedprox"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "10_FL_Survey_Kairouz2021.pdf",
+            "page": 25,
+            "score": 0.8604,
+            "chunk_id": "10_FL_Survey_Kairouz2021_p025_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 1,
+            "score": 0.8531,
+            "chunk_id": "05_FedBN_Li2021_p001_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "10_FL_Survey_Kairouz2021.pdf",
+            "page": 21,
+            "score": 0.849,
+            "chunk_id": "10_FL_Survey_Kairouz2021_p021_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8633,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 1,
+            "score": 0.8622,
+            "chunk_id": "05_FedBN_Li2021_p001_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 3,
+            "score": 0.8578,
+            "chunk_id": "04_FedNova_Wang2020_p003_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "02_FedProx_Li2020.pdf",
+            "page": 9,
+            "score": 0.8649,
+            "chunk_id": "02_FedProx_Li2020_p009_c03",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 11
+          },
+          {
+            "source_file": "02_FedProx_Li2020.pdf",
+            "page": 3,
+            "score": 0.8645,
+            "chunk_id": "02_FedProx_Li2020_p003_c03",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 13
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 1,
+            "score": 0.889,
+            "chunk_id": "05_FedBN_Li2021_p001_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R03",
+      "question": "SCAFFOLD 中控制变量的作用是什么？",
+      "expected_source_keywords": [
+        "scaffold"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8375,
+            "chunk_id": "04_FedNova_Wang2020_p002_c09",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8367,
+            "chunk_id": "04_FedNova_Wang2020_p005_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 11,
+            "score": 0.836,
+            "chunk_id": "04_FedNova_Wang2020_p011_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+            "page": 9,
+            "score": 0.8473,
+            "chunk_id": "03_SCAFFOLD_Karimireddy2020_p009_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+            "page": 5,
+            "score": 0.8472,
+            "chunk_id": "03_SCAFFOLD_Karimireddy2020_p005_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+            "page": 4,
+            "score": 0.8448,
+            "chunk_id": "03_SCAFFOLD_Karimireddy2020_p004_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+            "page": 9,
+            "score": 0.8473,
+            "chunk_id": "03_SCAFFOLD_Karimireddy2020_p009_c01",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+            "page": 5,
+            "score": 0.8472,
+            "chunk_id": "03_SCAFFOLD_Karimireddy2020_p005_c02",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 2
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8248,
+            "chunk_id": "04_FedNova_Wang2020_p005_c05",
+            "selection_reason": "diversity_fill",
+            "semantic_rank": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "R04",
+      "question": "FedNova 主要解决客户端本地训练步数不一致导致的什么问题？",
+      "expected_source_keywords": [
+        "fednova"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8463,
+            "chunk_id": "04_FedNova_Wang2020_p002_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 10,
+            "score": 0.8443,
+            "chunk_id": "04_FedNova_Wang2020_p010_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8441,
+            "chunk_id": "04_FedNova_Wang2020_p005_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8552,
+            "chunk_id": "04_FedNova_Wang2020_p005_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8497,
+            "chunk_id": "04_FedNova_Wang2020_p002_c08",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8497,
+            "chunk_id": "04_FedNova_Wang2020_p002_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8552,
+            "chunk_id": "04_FedNova_Wang2020_p005_c05",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8497,
+            "chunk_id": "04_FedNova_Wang2020_p002_c08",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 2
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8479,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+            "selection_reason": "diversity_fill",
+            "semantic_rank": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "R05",
+      "question": "FedBN 为什么不聚合 Batch Normalization 参数？",
+      "expected_source_keywords": [
+        "fedbn"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 3,
+            "score": 0.8698,
+            "chunk_id": "05_FedBN_Li2021_p003_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 6,
+            "score": 0.868,
+            "chunk_id": "08_FedDF_Lin2020_p006_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 9,
+            "score": 0.8663,
+            "chunk_id": "05_FedBN_Li2021_p009_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 3,
+            "score": 0.8701,
+            "chunk_id": "05_FedBN_Li2021_p003_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 6,
+            "score": 0.8664,
+            "chunk_id": "08_FedDF_Lin2020_p006_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 9,
+            "score": 0.8654,
+            "chunk_id": "05_FedBN_Li2021_p009_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 3,
+            "score": 0.8701,
+            "chunk_id": "05_FedBN_Li2021_p003_c03",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 9,
+            "score": 0.8654,
+            "chunk_id": "05_FedBN_Li2021_p009_c04",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 3
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 6,
+            "score": 0.8664,
+            "chunk_id": "08_FedDF_Lin2020_p006_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "R06",
+      "question": "Ditto 如何兼顾全局共享知识和客户端个性化？",
+      "expected_source_keywords": [
+        "ditto"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+            "page": 1,
+            "score": 0.8483,
+            "chunk_id": "13_FedLLM_Survey_Yao2024_p001_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 8,
+            "score": 0.8447,
+            "chunk_id": "06_Ditto_Li2021_p008_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8428,
+            "chunk_id": "04_FedNova_Wang2020_p002_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 1,
+            "score": 0.866,
+            "chunk_id": "06_Ditto_Li2021_p001_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 1,
+            "score": 0.8524,
+            "chunk_id": "06_Ditto_Li2021_p001_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 3,
+            "score": 0.8491,
+            "chunk_id": "06_Ditto_Li2021_p003_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 1,
+            "score": 0.866,
+            "chunk_id": "06_Ditto_Li2021_p001_c05",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 1,
+            "score": 0.8524,
+            "chunk_id": "06_Ditto_Li2021_p001_c01",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 2
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8331,
+            "chunk_id": "04_FedNova_Wang2020_p005_c05",
+            "selection_reason": "diversity_fill",
+            "semantic_rank": 17
+          }
+        ]
+      }
+    },
+    {
+      "id": "R07",
+      "question": "FedProto 为什么使用类别原型进行通信？",
+      "expected_source_keywords": [
+        "fedproto"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "07_FedProto_Tan2022.pdf",
+            "page": 3,
+            "score": 0.8417,
+            "chunk_id": "07_FedProto_Tan2022_p003_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "11_FDLoRA_Qi2024.pdf",
+            "page": 8,
+            "score": 0.8389,
+            "chunk_id": "11_FDLoRA_Qi2024_p008_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 2,
+            "score": 0.8369,
+            "chunk_id": "04_FedNova_Wang2020_p002_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "07_FedProto_Tan2022.pdf",
+            "page": 1,
+            "score": 0.8477,
+            "chunk_id": "07_FedProto_Tan2022_p001_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "07_FedProto_Tan2022.pdf",
+            "page": 4,
+            "score": 0.8448,
+            "chunk_id": "07_FedProto_Tan2022_p004_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "07_FedProto_Tan2022.pdf",
+            "page": 5,
+            "score": 0.8448,
+            "chunk_id": "07_FedProto_Tan2022_p005_c06",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "07_FedProto_Tan2022.pdf",
+            "page": 1,
+            "score": 0.8477,
+            "chunk_id": "07_FedProto_Tan2022_p001_c02",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "07_FedProto_Tan2022.pdf",
+            "page": 4,
+            "score": 0.8448,
+            "chunk_id": "07_FedProto_Tan2022_p004_c01",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 2
+          },
+          {
+            "source_file": "04_FedNova_Wang2020.pdf",
+            "page": 5,
+            "score": 0.8371,
+            "chunk_id": "04_FedNova_Wang2020_p005_c05",
+            "selection_reason": "diversity_fill",
+            "semantic_rank": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "R08",
+      "question": "FedDF 如何利用知识蒸馏聚合客户端模型？",
+      "expected_source_keywords": [
+        "feddf"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 11,
+            "score": 0.8616,
+            "chunk_id": "08_FedDF_Lin2020_p011_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 13,
+            "score": 0.8579,
+            "chunk_id": "08_FedDF_Lin2020_p013_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 3,
+            "score": 0.8577,
+            "chunk_id": "08_FedDF_Lin2020_p003_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "11_FDLoRA_Qi2024.pdf",
+            "page": 11,
+            "score": 0.8587,
+            "chunk_id": "11_FDLoRA_Qi2024_p011_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+            "page": 2,
+            "score": 0.8551,
+            "chunk_id": "13_FedLLM_Survey_Yao2024_p002_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 7,
+            "score": 0.8547,
+            "chunk_id": "08_FedDF_Lin2020_p007_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 7,
+            "score": 0.8547,
+            "chunk_id": "08_FedDF_Lin2020_p007_c04",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 3
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 2,
+            "score": 0.8545,
+            "chunk_id": "08_FedDF_Lin2020_p002_c02",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 4
+          },
+          {
+            "source_file": "11_FDLoRA_Qi2024.pdf",
+            "page": 11,
+            "score": 0.8587,
+            "chunk_id": "11_FDLoRA_Qi2024_p011_c05",
+            "selection_reason": "semantic",
+            "semantic_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R09",
+      "question": "FedAsync 中的 staleness 为什么会影响模型更新？",
+      "expected_source_keywords": [
+        "fedasync"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8748,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8626,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8599,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8753,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8599,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8596,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8753,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8599,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c03",
+            "selection_reason": "direct_algorithm_source",
+            "semantic_rank": 2
+          },
+          {
+            "source_file": "10_FL_Survey_Kairouz2021.pdf",
+            "page": 81,
+            "score": 0.847,
+            "chunk_id": "10_FL_Survey_Kairouz2021_p081_c03",
+            "selection_reason": "diversity_fill",
+            "semantic_rank": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "R10",
+      "question": "联邦学习中的统计异质性通常包含哪些类型？",
+      "expected_source_keywords": [
+        "kairouz"
+      ],
+      "v1_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8323,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "11_FDLoRA_Qi2024.pdf",
+            "page": 8,
+            "score": 0.8312,
+            "chunk_id": "11_FDLoRA_Qi2024_p008_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "08_FedDF_Lin2020.pdf",
+            "page": 13,
+            "score": 0.8293,
+            "chunk_id": "08_FedDF_Lin2020_p013_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_title_aware_vector": {
+        "hit_at_top_k": false,
+        "retrieved_sources": [
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8335,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 5,
+            "score": 0.8288,
+            "chunk_id": "09_FedAsync_Xie2020_p005_c03",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          },
+          {
+            "source_file": "09_FedAsync_Xie2020.pdf",
+            "page": 6,
+            "score": 0.8279,
+            "chunk_id": "09_FedAsync_Xie2020_p006_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": null
+          }
+        ]
+      },
+      "v2_hybrid": {
+        "hit_at_top_k": true,
+        "retrieved_sources": [
+          {
+            "source_file": "10_FL_Survey_Kairouz2021.pdf",
+            "page": 19,
+            "score": 0.8694,
+            "chunk_id": "10_FL_Survey_Kairouz2021_p019_c02",
+            "selection_reason": "semantic",
+            "semantic_rank": 1
+          },
+          {
+            "source_file": "06_Ditto_Li2021.pdf",
+            "page": 6,
+            "score": 0.8625,
+            "chunk_id": "06_Ditto_Li2021_p006_c01",
+            "selection_reason": "semantic",
+            "semantic_rank": 2
+          },
+          {
+            "source_file": "05_FedBN_Li2021.pdf",
+            "page": 1,
+            "score": 0.8608,
+            "chunk_id": "05_FedBN_Li2021_p001_c04",
+            "selection_reason": "semantic",
+            "semantic_rank": 3
+          }
+        ]
+      }
+    }
+  ]
+}

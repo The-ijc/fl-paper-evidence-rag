@@ -1,0 +1,201 @@
+{
+  "build_time": "2026-06-20T12:23:43.699702+00:00",
+  "chunk_version": "v2_1_evidence_clean",
+  "pdf_count_found": 13,
+  "chunk_count_total": 1082,
+  "total_characters": 840873,
+  "average_chunk_characters": 777.15,
+  "chunks_per_source": {
+    "01_FedAvg_McMahan2017.pdf": 49,
+    "02_FedProx_Li2020.pdf": 86,
+    "03_SCAFFOLD_Karimireddy2020.pdf": 45,
+    "04_FedNova_Wang2020.pdf": 47,
+    "05_FedBN_Li2021.pdf": 79,
+    "06_Ditto_Li2021.pdf": 56,
+    "07_FedProto_Tan2022.pdf": 43,
+    "08_FedDF_Lin2020.pdf": 46,
+    "09_FedAsync_Xie2020.pdf": 29,
+    "10_FL_Survey_Kairouz2021.pdf": 414,
+    "11_FDLoRA_Qi2024.pdf": 84,
+    "12_FLoRA_Wang2024.pdf": 55,
+    "13_FedLLM_Survey_Yao2024.pdf": 49
+  },
+  "drop_reasons_total": {
+    "too_short": 13,
+    "too_few_english_words": 13,
+    "reference_like": 280,
+    "garbage_marker": 79,
+    "suspicious_unicode": 2,
+    "low_english_ratio": 5
+  },
+  "documents": [
+    {
+      "source_file": "01_FedAvg_McMahan2017.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 9
+      },
+      "unique_chunk_count": 49
+    },
+    {
+      "source_file": "02_FedProx_Li2020.pdf",
+      "total_pages": 22,
+      "pages_with_text": 22,
+      "pages_without_text": 0,
+      "chunk_count": 86,
+      "drop_reasons": {
+        "garbage_marker": 61,
+        "reference_like": 9
+      },
+      "unique_chunk_count": 86
+    },
+    {
+      "source_file": "03_SCAFFOLD_Karimireddy2020.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 45,
+      "drop_reasons": {
+        "suspicious_unicode": 1,
+        "reference_like": 16
+      },
+      "unique_chunk_count": 45
+    },
+    {
+      "source_file": "04_FedNova_Wang2020.pdf",
+      "total_pages": 13,
+      "pages_with_text": 13,
+      "pages_without_text": 0,
+      "chunk_count": 47,
+      "drop_reasons": {
+        "garbage_marker": 18,
+        "too_short": 1,
+        "suspicious_unicode": 1,
+        "too_few_english_words": 1,
+        "reference_like": 14
+      },
+      "unique_chunk_count": 47
+    },
+    {
+      "source_file": "05_FedBN_Li2021.pdf",
+      "total_pages": 26,
+      "pages_with_text": 26,
+      "pages_without_text": 0,
+      "chunk_count": 79,
+      "drop_reasons": {
+        "low_english_ratio": 2,
+        "reference_like": 10,
+        "too_short": 2,
+        "too_few_english_words": 2
+      },
+      "unique_chunk_count": 79
+    },
+    {
+      "source_file": "06_Ditto_Li2021.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "low_english_ratio": 1,
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 15
+      },
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "07_FedProto_Tan2022.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 43,
+      "drop_reasons": {
+        "low_english_ratio": 1,
+        "reference_like": 10
+      },
+      "unique_chunk_count": 43
+    },
+    {
+      "source_file": "08_FedDF_Lin2020.pdf",
+      "total_pages": 13,
+      "pages_with_text": 13,
+      "pages_without_text": 0,
+      "chunk_count": 46,
+      "drop_reasons": {
+        "reference_like": 20
+      },
+      "unique_chunk_count": 46
+    },
+    {
+      "source_file": "09_FedAsync_Xie2020.pdf",
+      "total_pages": 11,
+      "pages_with_text": 11,
+      "pages_without_text": 0,
+      "chunk_count": 29,
+      "drop_reasons": {
+        "reference_like": 5,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "unique_chunk_count": 29
+    },
+    {
+      "source_file": "10_FL_Survey_Kairouz2021.pdf",
+      "total_pages": 121,
+      "pages_with_text": 121,
+      "pages_without_text": 0,
+      "chunk_count": 414,
+      "drop_reasons": {
+        "too_short": 4,
+        "too_few_english_words": 4,
+        "low_english_ratio": 1,
+        "reference_like": 131
+      },
+      "unique_chunk_count": 414
+    },
+    {
+      "source_file": "11_FDLoRA_Qi2024.pdf",
+      "total_pages": 16,
+      "pages_with_text": 16,
+      "pages_without_text": 0,
+      "chunk_count": 84,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 16
+      },
+      "unique_chunk_count": 84
+    },
+    {
+      "source_file": "12_FLoRA_Wang2024.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 55,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "reference_like": 7
+      },
+      "unique_chunk_count": 55
+    },
+    {
+      "source_file": "13_FedLLM_Survey_Yao2024.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "reference_like": 18
+      },
+      "unique_chunk_count": 49
+    }
+  ],
+  "output_chunks_file": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\chunks_v2_evidence_clean.jsonl"
+}

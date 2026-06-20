@@ -1,0 +1,12 @@
+{
+  "index_version": "v2_1_evidence_clean",
+  "build_time": "2026-06-20T12:26:01.217647+00:00",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_input": "source_stem + source_file + page + text",
+  "embedding_dimension": 384,
+  "vector_count": 1082,
+  "similarity": "cosine_similarity",
+  "faiss_index_type": "IndexFlatIP",
+  "chunk_source": "chunks_v2_evidence_clean.jsonl",
+  "source_chunks_file": "D:\\PythonProject3\\FL-LLM\\data\\knowledge\\processed\\chunks_v2_evidence_clean.jsonl"
+}
