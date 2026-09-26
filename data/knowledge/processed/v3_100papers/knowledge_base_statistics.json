@@ -1,0 +1,1590 @@
+{
+  "build_time": "2026-09-24T08:21:36.386483+00:00",
+  "index_version": "v3_100papers",
+  "paper_count": 100,
+  "retained_seed_count": 13,
+  "new_paper_count": 87,
+  "failed_download_count": 0,
+  "duplicate_pdf_count": 0,
+  "parse_failure_count": 0,
+  "category_distribution": {
+    "asynchronous_fl": 5,
+    "communication_efficiency": 5,
+    "cross_silo_device_systems": 5,
+    "decentralized_fl": 5,
+    "domain_adaptation_generalization": 5,
+    "fairness": 5,
+    "federated_distillation": 5,
+    "federated_foundation_models": 5,
+    "federated_graph_learning": 5,
+    "federated_multimodal": 5,
+    "federated_optimization": 5,
+    "federated_unlearning": 5,
+    "foundations_general": 5,
+    "model_heterogeneity": 5,
+    "personalized_fl": 5,
+    "privacy_preserving": 5,
+    "security_robustness": 5,
+    "statistical_heterogeneity": 5,
+    "systems_benchmarks_evaluation": 5,
+    "vertical_fl": 5
+  },
+  "year_distribution": {
+    "2017": 3,
+    "2018": 4,
+    "2019": 15,
+    "2020": 19,
+    "2021": 16,
+    "2022": 8,
+    "2023": 15,
+    "2024": 10,
+    "2025": 4,
+    "2026": 6
+  },
+  "venue_distribution": {
+    "arXiv": 78,
+    "AISTATS (PMLR 54)": 1,
+    "ICML (PMLR 139)": 1,
+    "NeurIPS 2023 (Datasets & Benchmarks)": 1,
+    "Proc. of ICML Workshop on Federated Learning for User Privacy and Data Confidentiality, July 2020": 1,
+    "ICC 2023 - IEEE International Conference on Communications": 1,
+    "USENIX OSDI (2021)": 1,
+    "ICML (2022)": 1,
+    "AAAI2024": 1,
+    "Transactions on Machine Learning Research, ISSN 2835-8856, 2025": 1,
+    "IEEE Network, 2019, 33(5): 156-165": 1,
+    "Proceedings of the 38th International Conference on Machine Learning, PMLR 139, 2021": 1,
+    "IEEE Access, vol. 13, pp. 54322-54337, 2025": 1,
+    "ICLR 2018": 1,
+    "in IEEE Transactions on Dependable and Secure Computing, vol. 21, no. 5, pp. 4309-4323, Sept.-Oct. 2024": 1,
+    "2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA), pp. 21-31, 2025": 1,
+    "Computational Science - ICCS 2023. ICCS 2023. Lecture Notes in Computer Science, vol 14073. Springer, Cham": 1,
+    "IEEE Transactions on Neural Networks and Learning Systems, Early Access, pp. 1-10, 2026": 1,
+    "IEEE Access, Volume 13 (2025) 190947 - 190963": 1,
+    "IEEE Transactions on Signal and Information Processing over Networks, vol. 8, pp. 799-814, 2022": 1,
+    "IEEE Transactions on Big Data (2022) 1-1": 1,
+    "GLOBECOM 2025 - 2025 IEEE Global Communications Conference, Taipei, Taiwan, 2025, pp. 1950-1955": 1,
+    "IEEE Transactions on Medical Imaging (2022) 1-12": 1
+  },
+  "total_pages": 1873,
+  "total_chunks": 7000,
+  "average_chunks_per_paper": 70.0,
+  "minimum_chunks_per_paper": 23,
+  "maximum_chunks_per_paper": 414,
+  "duplicate_chunks_removed": 3,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_dimension": 384,
+  "faiss_index_type": "IndexFlatIP",
+  "similarity": "cosine_similarity",
+  "chunking_baseline": {
+    "version": "v2_1_evidence_clean",
+    "chunk_size": 900,
+    "chunk_overlap": 150,
+    "minimum_line_length": 5,
+    "minimum_chunk_length": 80
+  },
+  "paths": {
+    "manifest": "D:\\PycharmProjects\\FL-LLM\\data\\knowledge\\papers_manifest.jsonl",
+    "chunks": "D:\\PycharmProjects\\FL-LLM\\data\\knowledge\\processed\\v3_100papers\\chunks_v3_100papers.jsonl",
+    "index": "D:\\PycharmProjects\\FL-LLM\\data\\knowledge\\processed\\v3_100papers\\fl_papers_v3_100papers.faiss",
+    "metadata": "D:\\PycharmProjects\\FL-LLM\\data\\knowledge\\processed\\v3_100papers\\fl_papers_v3_100papers_metadata.jsonl"
+  },
+  "documents": [
+    {
+      "source_file": "mcmahan-2017-communication-efficient-learning-of-deep.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 9
+      },
+      "paper_id": "mcmahan-2017-communication-efficient-learning-of-deep",
+      "category": "foundations_general",
+      "unique_chunk_count": 49
+    },
+    {
+      "source_file": "li-2018-federated-optimization-in-heterogeneous-networks.pdf",
+      "total_pages": 22,
+      "pages_with_text": 22,
+      "pages_without_text": 0,
+      "chunk_count": 86,
+      "drop_reasons": {
+        "garbage_marker": 61,
+        "reference_like": 9
+      },
+      "paper_id": "li-2018-federated-optimization-in-heterogeneous-networks",
+      "category": "statistical_heterogeneity",
+      "unique_chunk_count": 86
+    },
+    {
+      "source_file": "karimireddy-2019-scaffold-stochastic-controlled-averaging-for.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 45,
+      "drop_reasons": {
+        "suspicious_unicode": 1,
+        "reference_like": 16
+      },
+      "paper_id": "karimireddy-2019-scaffold-stochastic-controlled-averaging-for",
+      "category": "federated_optimization",
+      "unique_chunk_count": 45
+    },
+    {
+      "source_file": "wang-2020-tackling-the-objective-inconsistency-problem.pdf",
+      "total_pages": 13,
+      "pages_with_text": 13,
+      "pages_without_text": 0,
+      "chunk_count": 47,
+      "drop_reasons": {
+        "garbage_marker": 18,
+        "too_short": 1,
+        "suspicious_unicode": 1,
+        "too_few_english_words": 1,
+        "reference_like": 14
+      },
+      "paper_id": "wang-2020-tackling-the-objective-inconsistency-problem",
+      "category": "federated_optimization",
+      "unique_chunk_count": 47
+    },
+    {
+      "source_file": "li-2021-fedbn-federated-learning-on-non.pdf",
+      "total_pages": 26,
+      "pages_with_text": 26,
+      "pages_without_text": 0,
+      "chunk_count": 79,
+      "drop_reasons": {
+        "low_english_ratio": 2,
+        "reference_like": 10,
+        "too_short": 2,
+        "too_few_english_words": 2
+      },
+      "paper_id": "li-2021-fedbn-federated-learning-on-non",
+      "category": "domain_adaptation_generalization",
+      "unique_chunk_count": 79
+    },
+    {
+      "source_file": "li-2021-ditto-fair-and-robust-federated.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "low_english_ratio": 1,
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 15
+      },
+      "paper_id": "li-2021-ditto-fair-and-robust-federated",
+      "category": "personalized_fl",
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "tan-2021-fedproto-federated-prototype-learning-across.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 43,
+      "drop_reasons": {
+        "low_english_ratio": 1,
+        "reference_like": 10
+      },
+      "paper_id": "tan-2021-fedproto-federated-prototype-learning-across",
+      "category": "model_heterogeneity",
+      "unique_chunk_count": 43
+    },
+    {
+      "source_file": "lin-2020-ensemble-distillation-for-robust-model.pdf",
+      "total_pages": 13,
+      "pages_with_text": 13,
+      "pages_without_text": 0,
+      "chunk_count": 46,
+      "drop_reasons": {
+        "reference_like": 20
+      },
+      "paper_id": "lin-2020-ensemble-distillation-for-robust-model",
+      "category": "federated_distillation",
+      "unique_chunk_count": 46
+    },
+    {
+      "source_file": "xie-2019-asynchronous-federated-optimization.pdf",
+      "total_pages": 11,
+      "pages_with_text": 11,
+      "pages_without_text": 0,
+      "chunk_count": 29,
+      "drop_reasons": {
+        "reference_like": 5,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "xie-2019-asynchronous-federated-optimization",
+      "category": "asynchronous_fl",
+      "unique_chunk_count": 29
+    },
+    {
+      "source_file": "kairouz-2019-advances-and-open-problems-in.pdf",
+      "total_pages": 121,
+      "pages_with_text": 121,
+      "pages_without_text": 0,
+      "chunk_count": 414,
+      "drop_reasons": {
+        "too_short": 4,
+        "too_few_english_words": 4,
+        "low_english_ratio": 1,
+        "reference_like": 131
+      },
+      "paper_id": "kairouz-2019-advances-and-open-problems-in",
+      "category": "foundations_general",
+      "unique_chunk_count": 414
+    },
+    {
+      "source_file": "lu-2024-fdlora-personalized-federated-learning-of.pdf",
+      "total_pages": 16,
+      "pages_with_text": 16,
+      "pages_without_text": 0,
+      "chunk_count": 84,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 16
+      },
+      "paper_id": "lu-2024-fdlora-personalized-federated-learning-of",
+      "category": "federated_foundation_models",
+      "unique_chunk_count": 84
+    },
+    {
+      "source_file": "wang-2024-flora-federated-fine-tuning-large.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 55,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "reference_like": 7
+      },
+      "paper_id": "wang-2024-flora-federated-fine-tuning-large",
+      "category": "federated_foundation_models",
+      "unique_chunk_count": 55
+    },
+    {
+      "source_file": "yao-2024-federated-large-language-models-current.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "reference_like": 18
+      },
+      "paper_id": "yao-2024-federated-large-language-models-current",
+      "category": "federated_foundation_models",
+      "unique_chunk_count": 49
+    },
+    {
+      "source_file": "alam-2022-fedrolex-model-heterogeneous-federated-learning.pdf",
+      "total_pages": 20,
+      "pages_with_text": 20,
+      "pages_without_text": 0,
+      "chunk_count": 71,
+      "drop_reasons": {
+        "reference_like": 12
+      },
+      "paper_id": "alam-2022-fedrolex-model-heterogeneous-federated-learning",
+      "category": "model_heterogeneity",
+      "unique_chunk_count": 71
+    },
+    {
+      "source_file": "beutel-2020-flower-a-friendly-federated-learning.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 74,
+      "drop_reasons": {
+        "too_short": 3,
+        "too_few_english_words": 2,
+        "reference_like": 13
+      },
+      "paper_id": "beutel-2020-flower-a-friendly-federated-learning",
+      "category": "systems_benchmarks_evaluation",
+      "unique_chunk_count": 74
+    },
+    {
+      "source_file": "charles-2023-towards-federated-foundation-models-scalable.pdf",
+      "total_pages": 29,
+      "pages_with_text": 29,
+      "pages_without_text": 0,
+      "chunk_count": 92,
+      "drop_reasons": {
+        "reference_like": 27,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "charles-2023-towards-federated-foundation-models-scalable",
+      "category": "federated_foundation_models",
+      "unique_chunk_count": 92
+    },
+    {
+      "source_file": "chen-2020-vafl-a-method-of-vertical.pdf",
+      "total_pages": 22,
+      "pages_with_text": 22,
+      "pages_without_text": 0,
+      "chunk_count": 68,
+      "drop_reasons": {
+        "garbage_marker": 10,
+        "reference_like": 10,
+        "suspicious_unicode": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "chen-2020-vafl-a-method-of-vertical",
+      "category": "vertical_fl",
+      "unique_chunk_count": 68
+    },
+    {
+      "source_file": "diao-2020-heterofl-computation-and-communication-efficient.pdf",
+      "total_pages": 24,
+      "pages_with_text": 24,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "low_english_ratio": 5,
+        "reference_like": 9,
+        "too_few_english_words": 2
+      },
+      "paper_id": "diao-2020-heterofl-computation-and-communication-efficient",
+      "category": "model_heterogeneity",
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "dinh-2020-personalized-federated-learning-with-moreau.pdf",
+      "total_pages": 23,
+      "pages_with_text": 23,
+      "pages_without_text": 0,
+      "chunk_count": 62,
+      "drop_reasons": {
+        "reference_like": 15,
+        "suspicious_unicode": 4,
+        "low_english_ratio": 2,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "dinh-2020-personalized-federated-learning-with-moreau",
+      "category": "personalized_fl",
+      "unique_chunk_count": 62
+    },
+    {
+      "source_file": "ezzeldin-2021-fairfed-enabling-group-fairness-in.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 59,
+      "drop_reasons": {
+        "low_english_ratio": 3,
+        "reference_like": 8
+      },
+      "paper_id": "ezzeldin-2021-fairfed-enabling-group-fairness-in",
+      "category": "fairness",
+      "unique_chunk_count": 59
+    },
+    {
+      "source_file": "fallah-2020-personalized-federated-learning-a-meta.pdf",
+      "total_pages": 29,
+      "pages_with_text": 29,
+      "pages_without_text": 0,
+      "chunk_count": 70,
+      "drop_reasons": {
+        "reference_like": 10,
+        "too_short": 4,
+        "too_few_english_words": 4,
+        "suspicious_unicode": 9,
+        "low_english_ratio": 3
+      },
+      "paper_id": "fallah-2020-personalized-federated-learning-a-meta",
+      "category": "personalized_fl",
+      "unique_chunk_count": 70
+    },
+    {
+      "source_file": "he-2021-fedgraphnn-a-federated-learning-system.pdf",
+      "total_pages": 32,
+      "pages_with_text": 32,
+      "pages_without_text": 0,
+      "chunk_count": 88,
+      "drop_reasons": {
+        "low_english_ratio": 1,
+        "reference_like": 30,
+        "too_short": 2,
+        "too_few_english_words": 2
+      },
+      "paper_id": "he-2021-fedgraphnn-a-federated-learning-system",
+      "category": "federated_graph_learning",
+      "unique_chunk_count": 88
+    },
+    {
+      "source_file": "hu-2019-decentralized-federated-learning-a-segmented.pdf",
+      "total_pages": 7,
+      "pages_with_text": 7,
+      "pages_without_text": 0,
+      "chunk_count": 38,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 1,
+        "low_english_ratio": 1,
+        "reference_like": 5
+      },
+      "paper_id": "hu-2019-decentralized-federated-learning-a-segmented",
+      "category": "decentralized_fl",
+      "unique_chunk_count": 38
+    },
+    {
+      "source_file": "hu-2023-clustered-data-sharing-for-non.pdf",
+      "total_pages": 7,
+      "pages_with_text": 7,
+      "pages_without_text": 0,
+      "chunk_count": 36,
+      "drop_reasons": {
+        "reference_like": 3
+      },
+      "paper_id": "hu-2023-clustered-data-sharing-for-non",
+      "category": "statistical_heterogeneity",
+      "unique_chunk_count": 36
+    },
+    {
+      "source_file": "karimireddy-2020-mime-mimicking-centralized-stochastic-algorithms.pdf",
+      "total_pages": 40,
+      "pages_with_text": 40,
+      "pages_without_text": 0,
+      "chunk_count": 122,
+      "drop_reasons": {
+        "reference_like": 17,
+        "too_few_english_words": 6,
+        "low_english_ratio": 4,
+        "too_short": 3,
+        "suspicious_unicode": 2
+      },
+      "paper_id": "karimireddy-2020-mime-mimicking-centralized-stochastic-algorithms",
+      "category": "federated_optimization",
+      "unique_chunk_count": 122
+    },
+    {
+      "source_file": "kopparapu-2020-fedcd-improving-performance-in-non.pdf",
+      "total_pages": 6,
+      "pages_with_text": 6,
+      "pages_without_text": 0,
+      "chunk_count": 31,
+      "drop_reasons": {
+        "reference_like": 3
+      },
+      "paper_id": "kopparapu-2020-fedcd-improving-performance-in-non",
+      "category": "statistical_heterogeneity",
+      "unique_chunk_count": 31
+    },
+    {
+      "source_file": "lai-2020-oort-efficient-federated-learning-via.pdf",
+      "total_pages": 19,
+      "pages_with_text": 19,
+      "pages_without_text": 0,
+      "chunk_count": 99,
+      "drop_reasons": {
+        "too_short": 3,
+        "too_few_english_words": 3,
+        "reference_like": 16
+      },
+      "paper_id": "lai-2020-oort-efficient-federated-learning-via",
+      "category": "cross_silo_device_systems",
+      "unique_chunk_count": 99
+    },
+    {
+      "source_file": "lai-2021-fedscale-benchmarking-model-and-system.pdf",
+      "total_pages": 14,
+      "pages_with_text": 14,
+      "pages_without_text": 0,
+      "chunk_count": 67,
+      "drop_reasons": {
+        "reference_like": 9
+      },
+      "paper_id": "lai-2021-fedscale-benchmarking-model-and-system",
+      "category": "systems_benchmarks_evaluation",
+      "unique_chunk_count": 67
+    },
+    {
+      "source_file": "li-2019-fair-resource-allocation-in-federated.pdf",
+      "total_pages": 27,
+      "pages_with_text": 27,
+      "pages_without_text": 0,
+      "chunk_count": 96,
+      "drop_reasons": {
+        "too_few_english_words": 3,
+        "low_english_ratio": 3,
+        "garbage_marker": 10,
+        "reference_like": 10
+      },
+      "paper_id": "li-2019-fair-resource-allocation-in-federated",
+      "category": "fairness",
+      "unique_chunk_count": 96
+    },
+    {
+      "source_file": "li-2019-fedmd-heterogenous-federated-learning-via.pdf",
+      "total_pages": 8,
+      "pages_with_text": 8,
+      "pages_without_text": 0,
+      "chunk_count": 24,
+      "drop_reasons": {
+        "reference_like": 5,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "li-2019-fedmd-heterogenous-federated-learning-via",
+      "category": "federated_distillation",
+      "unique_chunk_count": 24
+    },
+    {
+      "source_file": "li-2023-towards-interpretable-federated-learning.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 58,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 9
+      },
+      "paper_id": "li-2023-towards-interpretable-federated-learning",
+      "category": "foundations_general",
+      "unique_chunk_count": 58
+    },
+    {
+      "source_file": "li-2025-feature-distillation-is-the-better.pdf",
+      "total_pages": 13,
+      "pages_with_text": 13,
+      "pages_without_text": 0,
+      "chunk_count": 46,
+      "drop_reasons": {
+        "low_english_ratio": 2,
+        "reference_like": 15
+      },
+      "paper_id": "li-2025-feature-distillation-is-the-better",
+      "category": "federated_distillation",
+      "unique_chunk_count": 46
+    },
+    {
+      "source_file": "liu-2020-federated-unlearning.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "reference_like": 7,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "liu-2020-federated-unlearning",
+      "category": "federated_unlearning",
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "liu-2023-ufda-universal-federated-domain-adaptation.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 45,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 1,
+        "low_english_ratio": 1,
+        "reference_like": 13
+      },
+      "paper_id": "liu-2023-ufda-universal-federated-domain-adaptation",
+      "category": "domain_adaptation_generalization",
+      "unique_chunk_count": 45
+    },
+    {
+      "source_file": "mcmahan-2017-learning-differentially-private-recurrent-language.pdf",
+      "total_pages": 14,
+      "pages_with_text": 14,
+      "pages_without_text": 0,
+      "chunk_count": 59,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 6
+      },
+      "paper_id": "mcmahan-2017-learning-differentially-private-recurrent-language",
+      "category": "privacy_preserving",
+      "unique_chunk_count": 59
+    },
+    {
+      "source_file": "nguyen-2021-federated-learning-with-buffered-asynchronous.pdf",
+      "total_pages": 27,
+      "pages_with_text": 27,
+      "pages_without_text": 0,
+      "chunk_count": 79,
+      "drop_reasons": {
+        "reference_like": 18,
+        "suspicious_unicode": 6
+      },
+      "paper_id": "nguyen-2021-federated-learning-with-buffered-asynchronous",
+      "category": "asynchronous_fl",
+      "unique_chunk_count": 79
+    },
+    {
+      "source_file": "orzikulova-2026-multimodal-federated-learning-under-dual.pdf",
+      "total_pages": 17,
+      "pages_with_text": 17,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "too_few_english_words": 1,
+        "low_english_ratio": 2,
+        "too_short": 1,
+        "reference_like": 12
+      },
+      "paper_id": "orzikulova-2026-multimodal-federated-learning-under-dual",
+      "category": "federated_multimodal",
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "reddi-2020-adaptive-federated-optimization.pdf",
+      "total_pages": 38,
+      "pages_with_text": 38,
+      "pages_without_text": 0,
+      "chunk_count": 112,
+      "drop_reasons": {
+        "low_english_ratio": 16,
+        "reference_like": 11,
+        "suspicious_unicode": 4,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "reddi-2020-adaptive-federated-optimization",
+      "category": "federated_optimization",
+      "unique_chunk_count": 112
+    },
+    {
+      "source_file": "reisizadeh-2019-fedpaq-a-communication-efficient-federated.pdf",
+      "total_pages": 28,
+      "pages_with_text": 28,
+      "pages_without_text": 0,
+      "chunk_count": 67,
+      "drop_reasons": {
+        "reference_like": 11,
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "low_english_ratio": 2,
+        "suspicious_unicode": 15,
+        "low_printable_ratio": 4
+      },
+      "paper_id": "reisizadeh-2019-fedpaq-a-communication-efficient-federated",
+      "category": "communication_efficiency",
+      "unique_chunk_count": 67
+    },
+    {
+      "source_file": "roy-2019-braintorrent-a-peer-to-peer.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 26,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 1,
+        "reference_like": 3
+      },
+      "paper_id": "roy-2019-braintorrent-a-peer-to-peer",
+      "category": "decentralized_fl",
+      "unique_chunk_count": 26
+    },
+    {
+      "source_file": "sun-2019-can-you-really-backdoor-federated.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 28,
+      "drop_reasons": {
+        "reference_like": 10
+      },
+      "paper_id": "sun-2019-can-you-really-backdoor-federated",
+      "category": "security_robustness",
+      "unique_chunk_count": 28
+    },
+    {
+      "source_file": "tobaben-2024-neurips-2023-competition-privacy-preserving.pdf",
+      "total_pages": 33,
+      "pages_with_text": 33,
+      "pages_without_text": 0,
+      "chunk_count": 105,
+      "drop_reasons": {
+        "reference_like": 24,
+        "suspicious_unicode": 1
+      },
+      "paper_id": "tobaben-2024-neurips-2023-competition-privacy-preserving",
+      "category": "privacy_preserving",
+      "unique_chunk_count": 105
+    },
+    {
+      "source_file": "wang-2018-in-edge-ai-intelligentizing-mobile.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 53,
+      "drop_reasons": {
+        "reference_like": 4
+      },
+      "paper_id": "wang-2018-in-edge-ai-intelligentizing-mobile",
+      "category": "systems_benchmarks_evaluation",
+      "unique_chunk_count": 53
+    },
+    {
+      "source_file": "zhu-2021-data-free-knowledge-distillation-for.pdf",
+      "total_pages": 20,
+      "pages_with_text": 20,
+      "pages_without_text": 0,
+      "chunk_count": 76,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 4,
+        "low_english_ratio": 2,
+        "reference_like": 10
+      },
+      "paper_id": "zhu-2021-data-free-knowledge-distillation-for",
+      "category": "federated_distillation",
+      "unique_chunk_count": 76
+    },
+    {
+      "source_file": "ren-2023-towards-quantum-federated-learning.pdf",
+      "total_pages": 21,
+      "pages_with_text": 21,
+      "pages_without_text": 0,
+      "chunk_count": 121,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 27,
+        "suspicious_unicode": 1
+      },
+      "paper_id": "ren-2023-towards-quantum-federated-learning",
+      "category": "foundations_general",
+      "unique_chunk_count": 121
+    },
+    {
+      "source_file": "qiu-2023-efficient-vertical-federated-learning-with.pdf",
+      "total_pages": 8,
+      "pages_with_text": 8,
+      "pages_without_text": 0,
+      "chunk_count": 36,
+      "drop_reasons": {
+        "reference_like": 6,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "qiu-2023-efficient-vertical-federated-learning-with",
+      "category": "foundations_general",
+      "unique_chunk_count": 36
+    },
+    {
+      "source_file": "ard-2026-enhanced-privacy-and-communication-efficiency.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 82,
+      "drop_reasons": {
+        "low_english_ratio": 1,
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 12
+      },
+      "paper_id": "ard-2026-enhanced-privacy-and-communication-efficiency",
+      "category": "statistical_heterogeneity",
+      "unique_chunk_count": 82
+    },
+    {
+      "source_file": "cheng-2023-momentum-benefits-non-iid-federated.pdf",
+      "total_pages": 34,
+      "pages_with_text": 34,
+      "pages_without_text": 0,
+      "chunk_count": 91,
+      "drop_reasons": {
+        "reference_like": 10,
+        "too_short": 3,
+        "too_few_english_words": 2,
+        "low_english_ratio": 3
+      },
+      "paper_id": "cheng-2023-momentum-benefits-non-iid-federated",
+      "category": "statistical_heterogeneity",
+      "unique_chunk_count": 91
+    },
+    {
+      "source_file": "huang-2020-personalized-cross-silo-federated-learning.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 47,
+      "drop_reasons": {
+        "reference_like": 8
+      },
+      "paper_id": "huang-2020-personalized-cross-silo-federated-learning",
+      "category": "personalized_fl",
+      "unique_chunk_count": 47
+    },
+    {
+      "source_file": "collins-2021-exploiting-shared-representations-for-personalized.pdf",
+      "total_pages": 39,
+      "pages_with_text": 39,
+      "pages_without_text": 0,
+      "chunk_count": 105,
+      "drop_reasons": {
+        "reference_like": 14,
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "suspicious_unicode": 2
+      },
+      "paper_id": "collins-2021-exploiting-shared-representations-for-personalized",
+      "category": "personalized_fl",
+      "unique_chunk_count": 105
+    },
+    {
+      "source_file": "shahdadian-2026-hasa-subnet-allocation-for-compute.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 57,
+      "drop_reasons": {
+        "reference_like": 6
+      },
+      "paper_id": "shahdadian-2026-hasa-subnet-allocation-for-compute",
+      "category": "model_heterogeneity",
+      "unique_chunk_count": 57
+    },
+    {
+      "source_file": "ma-2026-fedtopo-relation-level-topology-sharing.pdf",
+      "total_pages": 13,
+      "pages_with_text": 13,
+      "pages_without_text": 0,
+      "chunk_count": 72,
+      "drop_reasons": {
+        "reference_like": 10
+      },
+      "paper_id": "ma-2026-fedtopo-relation-level-topology-sharing",
+      "category": "model_heterogeneity",
+      "unique_chunk_count": 72
+    },
+    {
+      "source_file": "he-2020-group-knowledge-transfer-federated-learning.pdf",
+      "total_pages": 17,
+      "pages_with_text": 17,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "reference_like": 16,
+        "garbage_marker": 31
+      },
+      "paper_id": "he-2020-group-knowledge-transfer-federated-learning",
+      "category": "federated_distillation",
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "lin-2017-deep-gradient-compression-reducing-the.pdf",
+      "total_pages": 14,
+      "pages_with_text": 14,
+      "pages_without_text": 0,
+      "chunk_count": 48,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 8
+      },
+      "paper_id": "lin-2017-deep-gradient-compression-reducing-the",
+      "category": "communication_efficiency",
+      "unique_chunk_count": 48
+    },
+    {
+      "source_file": "rothchild-2020-fetchsgd-communication-efficient-federated-learning.pdf",
+      "total_pages": 29,
+      "pages_with_text": 29,
+      "pages_without_text": 0,
+      "chunk_count": 107,
+      "drop_reasons": {
+        "garbage_marker": 4,
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "reference_like": 11,
+        "suspicious_unicode": 6
+      },
+      "paper_id": "rothchild-2020-fetchsgd-communication-efficient-federated-learning",
+      "category": "communication_efficiency",
+      "unique_chunk_count": 105
+    },
+    {
+      "source_file": "sattler-2019-robust-and-communication-efficient-federated.pdf",
+      "total_pages": 17,
+      "pages_with_text": 17,
+      "pages_without_text": 0,
+      "chunk_count": 92,
+      "drop_reasons": {
+        "too_short": 1,
+        "reference_like": 9
+      },
+      "paper_id": "sattler-2019-robust-and-communication-efficient-federated",
+      "category": "communication_efficiency",
+      "unique_chunk_count": 92
+    },
+    {
+      "source_file": "wu-2021-fedkd-communication-efficient-federated-learning.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 54,
+      "drop_reasons": {
+        "reference_like": 8,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "wu-2021-fedkd-communication-efficient-federated-learning",
+      "category": "communication_efficiency",
+      "unique_chunk_count": 54
+    },
+    {
+      "source_file": "acar-2021-federated-learning-based-on-dynamic.pdf",
+      "total_pages": 43,
+      "pages_with_text": 43,
+      "pages_without_text": 0,
+      "chunk_count": 113,
+      "drop_reasons": {
+        "low_english_ratio": 7,
+        "too_few_english_words": 4,
+        "reference_like": 10,
+        "suspicious_unicode": 8,
+        "too_short": 2,
+        "low_printable_ratio": 1
+      },
+      "paper_id": "acar-2021-federated-learning-based-on-dynamic",
+      "category": "federated_optimization",
+      "unique_chunk_count": 113
+    },
+    {
+      "source_file": "xu-2025-tapfed-threshold-secure-aggregation-for.pdf",
+      "total_pages": 14,
+      "pages_with_text": 14,
+      "pages_without_text": 0,
+      "chunk_count": 86,
+      "drop_reasons": {
+        "reference_like": 12,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "xu-2025-tapfed-threshold-secure-aggregation-for",
+      "category": "privacy_preserving",
+      "unique_chunk_count": 86
+    },
+    {
+      "source_file": "he-2025-ppfl-rdsn-privacy-preserving-federated.pdf",
+      "total_pages": 14,
+      "pages_with_text": 14,
+      "pages_without_text": 0,
+      "chunk_count": 58,
+      "drop_reasons": {
+        "reference_like": 19
+      },
+      "paper_id": "he-2025-ppfl-rdsn-privacy-preserving-federated",
+      "category": "privacy_preserving",
+      "unique_chunk_count": 58
+    },
+    {
+      "source_file": "ergun-2021-sparsified-secure-aggregation-for-privacy.pdf",
+      "total_pages": 28,
+      "pages_with_text": 28,
+      "pages_without_text": 0,
+      "chunk_count": 89,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 3,
+        "garbage_marker": 9,
+        "reference_like": 13,
+        "low_english_ratio": 1,
+        "suspicious_unicode": 2
+      },
+      "paper_id": "ergun-2021-sparsified-secure-aggregation-for-privacy",
+      "category": "privacy_preserving",
+      "unique_chunk_count": 89
+    },
+    {
+      "source_file": "bagdasaryan-2018-how-to-backdoor-federated-learning.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 86,
+      "drop_reasons": {
+        "reference_like": 13
+      },
+      "paper_id": "bagdasaryan-2018-how-to-backdoor-federated-learning",
+      "category": "security_robustness",
+      "unique_chunk_count": 86
+    },
+    {
+      "source_file": "zhu-2019-deep-leakage-from-gradients.pdf",
+      "total_pages": 11,
+      "pages_with_text": 11,
+      "pages_without_text": 0,
+      "chunk_count": 40,
+      "drop_reasons": {
+        "reference_like": 11,
+        "too_short": 13,
+        "too_few_english_words": 14,
+        "garbage_marker": 115
+      },
+      "paper_id": "zhu-2019-deep-leakage-from-gradients",
+      "category": "security_robustness",
+      "unique_chunk_count": 39
+    },
+    {
+      "source_file": "cao-2020-fltrust-byzantine-robust-federated-learning.pdf",
+      "total_pages": 18,
+      "pages_with_text": 18,
+      "pages_without_text": 0,
+      "chunk_count": 100,
+      "drop_reasons": {
+        "too_short": 3,
+        "too_few_english_words": 3,
+        "reference_like": 9,
+        "suspicious_unicode": 8,
+        "low_printable_ratio": 1,
+        "low_english_ratio": 1
+      },
+      "paper_id": "cao-2020-fltrust-byzantine-robust-federated-learning",
+      "category": "security_robustness",
+      "unique_chunk_count": 100
+    },
+    {
+      "source_file": "wang-2020-attack-of-the-tails-yes.pdf",
+      "total_pages": 28,
+      "pages_with_text": 28,
+      "pages_without_text": 0,
+      "chunk_count": 98,
+      "drop_reasons": {
+        "reference_like": 25,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "wang-2020-attack-of-the-tails-yes",
+      "category": "security_robustness",
+      "unique_chunk_count": 98
+    },
+    {
+      "source_file": "hu-2020-federated-learning-meets-multi-objective.pdf",
+      "total_pages": 31,
+      "pages_with_text": 31,
+      "pages_without_text": 0,
+      "chunk_count": 102,
+      "drop_reasons": {
+        "reference_like": 10,
+        "too_short": 2,
+        "too_few_english_words": 6,
+        "low_english_ratio": 19
+      },
+      "paper_id": "hu-2020-federated-learning-meets-multi-objective",
+      "category": "fairness",
+      "unique_chunk_count": 102
+    },
+    {
+      "source_file": "mohri-2019-agnostic-federated-learning.pdf",
+      "total_pages": 30,
+      "pages_with_text": 30,
+      "pages_without_text": 0,
+      "chunk_count": 83,
+      "drop_reasons": {
+        "garbage_marker": 5,
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "reference_like": 11
+      },
+      "paper_id": "mohri-2019-agnostic-federated-learning",
+      "category": "fairness",
+      "unique_chunk_count": 83
+    },
+    {
+      "source_file": "salazar-2022-fair-fate-fair-federated-learning.pdf",
+      "total_pages": 16,
+      "pages_with_text": 16,
+      "pages_without_text": 0,
+      "chunk_count": 40,
+      "drop_reasons": {
+        "too_few_english_words": 6,
+        "low_english_ratio": 6,
+        "reference_like": 5
+      },
+      "paper_id": "salazar-2022-fair-fate-fair-federated-learning",
+      "category": "fairness",
+      "unique_chunk_count": 40
+    },
+    {
+      "source_file": "jin-2023-forgettable-federated-linear-learning-with.pdf",
+      "total_pages": 20,
+      "pages_with_text": 20,
+      "pages_without_text": 0,
+      "chunk_count": 90,
+      "drop_reasons": {
+        "too_short": 4,
+        "reference_like": 10,
+        "too_few_english_words": 3,
+        "low_printable_ratio": 1
+      },
+      "paper_id": "jin-2023-forgettable-federated-linear-learning-with",
+      "category": "federated_unlearning",
+      "unique_chunk_count": 90
+    },
+    {
+      "source_file": "li-2023-subspace-based-federated-unlearning.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 51,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 9
+      },
+      "paper_id": "li-2023-subspace-based-federated-unlearning",
+      "category": "federated_unlearning",
+      "unique_chunk_count": 51
+    },
+    {
+      "source_file": "varshney-2024-efficient-federated-unlearning-under-plausible.pdf",
+      "total_pages": 19,
+      "pages_with_text": 19,
+      "pages_without_text": 0,
+      "chunk_count": 58,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 3,
+        "reference_like": 6
+      },
+      "paper_id": "varshney-2024-efficient-federated-unlearning-under-plausible",
+      "category": "federated_unlearning",
+      "unique_chunk_count": 58
+    },
+    {
+      "source_file": "ding-2023-strategic-data-revocation-in-federated.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 54,
+      "drop_reasons": {
+        "reference_like": 8
+      },
+      "paper_id": "ding-2023-strategic-data-revocation-in-federated",
+      "category": "federated_unlearning",
+      "unique_chunk_count": 54
+    },
+    {
+      "source_file": "toghani-2022-persa-fl-personalized-asynchronous-federated.pdf",
+      "total_pages": 41,
+      "pages_with_text": 41,
+      "pages_without_text": 0,
+      "chunk_count": 87,
+      "drop_reasons": {
+        "reference_like": 19,
+        "too_short": 3,
+        "too_few_english_words": 4,
+        "low_english_ratio": 1
+      },
+      "paper_id": "toghani-2022-persa-fl-personalized-asynchronous-federated",
+      "category": "asynchronous_fl",
+      "unique_chunk_count": 87
+    },
+    {
+      "source_file": "xu-2022-an-efficient-and-reliable-asynchronous.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 77,
+      "drop_reasons": {
+        "reference_like": 15,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "xu-2022-an-efficient-and-reliable-asynchronous",
+      "category": "asynchronous_fl",
+      "unique_chunk_count": 77
+    },
+    {
+      "source_file": "li-2023-fedcompass-efficient-cross-silo-federated.pdf",
+      "total_pages": 37,
+      "pages_with_text": 37,
+      "pages_without_text": 0,
+      "chunk_count": 140,
+      "drop_reasons": {
+        "low_english_ratio": 9,
+        "reference_like": 12,
+        "too_few_english_words": 4
+      },
+      "paper_id": "li-2023-fedcompass-efficient-cross-silo-federated",
+      "category": "asynchronous_fl",
+      "unique_chunk_count": 140
+    },
+    {
+      "source_file": "wang-2019-matcha-speeding-up-decentralized-sgd.pdf",
+      "total_pages": 20,
+      "pages_with_text": 20,
+      "pages_without_text": 0,
+      "chunk_count": 55,
+      "drop_reasons": {
+        "reference_like": 7,
+        "suspicious_unicode": 10,
+        "low_printable_ratio": 1,
+        "too_few_english_words": 2,
+        "low_english_ratio": 2,
+        "too_short": 1
+      },
+      "paper_id": "wang-2019-matcha-speeding-up-decentralized-sgd",
+      "category": "decentralized_fl",
+      "unique_chunk_count": 55
+    },
+    {
+      "source_file": "cajaraville-aboy-2024-byzantine-robust-aggregation-for-securing.pdf",
+      "total_pages": 18,
+      "pages_with_text": 18,
+      "pages_without_text": 0,
+      "chunk_count": 88,
+      "drop_reasons": {
+        "low_english_ratio": 2,
+        "reference_like": 12
+      },
+      "paper_id": "cajaraville-aboy-2024-byzantine-robust-aggregation-for-securing",
+      "category": "decentralized_fl",
+      "unique_chunk_count": 88
+    },
+    {
+      "source_file": "taya-2021-decentralized-and-model-free-federated.pdf",
+      "total_pages": 17,
+      "pages_with_text": 17,
+      "pages_without_text": 0,
+      "chunk_count": 88,
+      "drop_reasons": {
+        "too_short": 1,
+        "low_english_ratio": 2,
+        "suspicious_unicode": 2,
+        "reference_like": 11
+      },
+      "paper_id": "taya-2021-decentralized-and-model-free-federated",
+      "category": "decentralized_fl",
+      "unique_chunk_count": 88
+    },
+    {
+      "source_file": "cheng-2019-secureboost-a-lossless-federated-learning.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "reference_like": 9
+      },
+      "paper_id": "cheng-2019-secureboost-a-lossless-federated-learning",
+      "category": "vertical_fl",
+      "unique_chunk_count": 49
+    },
+    {
+      "source_file": "wu-2022-practical-vertical-federated-learning-with.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 77,
+      "drop_reasons": {
+        "too_short": 1,
+        "low_english_ratio": 2,
+        "reference_like": 10
+      },
+      "paper_id": "wu-2022-practical-vertical-federated-learning-with",
+      "category": "vertical_fl",
+      "unique_chunk_count": 77
+    },
+    {
+      "source_file": "xia-2021-a-vertical-federated-learning-framework.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 45,
+      "drop_reasons": {
+        "reference_like": 8
+      },
+      "paper_id": "xia-2021-a-vertical-federated-learning-framework",
+      "category": "vertical_fl",
+      "unique_chunk_count": 45
+    },
+    {
+      "source_file": "cai-2022-accelerating-vertical-federated-learning.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 56,
+      "drop_reasons": {
+        "too_short": 1,
+        "too_few_english_words": 1,
+        "reference_like": 10
+      },
+      "paper_id": "cai-2022-accelerating-vertical-federated-learning",
+      "category": "vertical_fl",
+      "unique_chunk_count": 56
+    },
+    {
+      "source_file": "bonawitz-2019-towards-federated-learning-at-scale.pdf",
+      "total_pages": 15,
+      "pages_with_text": 15,
+      "pages_without_text": 0,
+      "chunk_count": 68,
+      "drop_reasons": {
+        "too_short": 2,
+        "reference_like": 7
+      },
+      "paper_id": "bonawitz-2019-towards-federated-learning-at-scale",
+      "category": "cross_silo_device_systems",
+      "unique_chunk_count": 68
+    },
+    {
+      "source_file": "nguyen-2025-a-coopetitive-compatible-data-generation.pdf",
+      "total_pages": 6,
+      "pages_with_text": 6,
+      "pages_without_text": 0,
+      "chunk_count": 35,
+      "drop_reasons": {
+        "reference_like": 5
+      },
+      "paper_id": "nguyen-2025-a-coopetitive-compatible-data-generation",
+      "category": "cross_silo_device_systems",
+      "unique_chunk_count": 35
+    },
+    {
+      "source_file": "do-2022-reducing-training-time-in-cross.pdf",
+      "total_pages": 11,
+      "pages_with_text": 11,
+      "pages_without_text": 0,
+      "chunk_count": 38,
+      "drop_reasons": {
+        "suspicious_unicode": 1,
+        "low_english_ratio": 2,
+        "reference_like": 20,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "do-2022-reducing-training-time-in-cross",
+      "category": "cross_silo_device_systems",
+      "unique_chunk_count": 38
+    },
+    {
+      "source_file": "li-2023-appflx-providing-privacy-preserving-cross.pdf",
+      "total_pages": 4,
+      "pages_with_text": 4,
+      "pages_without_text": 0,
+      "chunk_count": 23,
+      "drop_reasons": {
+        "reference_like": 4
+      },
+      "paper_id": "li-2023-appflx-providing-privacy-preserving-cross",
+      "category": "cross_silo_device_systems",
+      "unique_chunk_count": 23
+    },
+    {
+      "source_file": "wei-2024-multi-source-collaborative-gradient-discrepancy.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 46,
+      "drop_reasons": {
+        "reference_like": 11
+      },
+      "paper_id": "wei-2024-multi-source-collaborative-gradient-discrepancy",
+      "category": "domain_adaptation_generalization",
+      "unique_chunk_count": 46
+    },
+    {
+      "source_file": "yi-2023-model-contrastive-federated-domain-adaptation.pdf",
+      "total_pages": 11,
+      "pages_with_text": 11,
+      "pages_without_text": 0,
+      "chunk_count": 53,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "garbage_marker": 10,
+        "low_english_ratio": 1,
+        "reference_like": 16
+      },
+      "paper_id": "yi-2023-model-contrastive-federated-domain-adaptation",
+      "category": "domain_adaptation_generalization",
+      "unique_chunk_count": 53
+    },
+    {
+      "source_file": "radwan-2024-fedpartwhole-federated-domain-generalization-via.pdf",
+      "total_pages": 8,
+      "pages_with_text": 8,
+      "pages_without_text": 0,
+      "chunk_count": 35,
+      "drop_reasons": {
+        "reference_like": 7
+      },
+      "paper_id": "radwan-2024-fedpartwhole-federated-domain-generalization-via",
+      "category": "domain_adaptation_generalization",
+      "unique_chunk_count": 35
+    },
+    {
+      "source_file": "zhang-2021-subgraph-federated-learning-with-missing.pdf",
+      "total_pages": 19,
+      "pages_with_text": 19,
+      "pages_without_text": 0,
+      "chunk_count": 71,
+      "drop_reasons": {
+        "low_english_ratio": 2,
+        "reference_like": 9,
+        "too_short": 1,
+        "too_few_english_words": 1
+      },
+      "paper_id": "zhang-2021-subgraph-federated-learning-with-missing",
+      "category": "federated_graph_learning",
+      "unique_chunk_count": 71
+    },
+    {
+      "source_file": "peng-2021-fedni-federated-graph-learning-with.pdf",
+      "total_pages": 12,
+      "pages_with_text": 12,
+      "pages_without_text": 0,
+      "chunk_count": 67,
+      "drop_reasons": {
+        "too_short": 1,
+        "low_english_ratio": 1,
+        "garbage_marker": 5,
+        "reference_like": 10
+      },
+      "paper_id": "peng-2021-fedni-federated-graph-learning-with",
+      "category": "federated_graph_learning",
+      "unique_chunk_count": 67
+    },
+    {
+      "source_file": "zhang-2022-fedego-privacy-preserving-personalized-federated.pdf",
+      "total_pages": 25,
+      "pages_with_text": 25,
+      "pages_without_text": 0,
+      "chunk_count": 84,
+      "drop_reasons": {
+        "reference_like": 7,
+        "suspicious_unicode": 2
+      },
+      "paper_id": "zhang-2022-fedego-privacy-preserving-personalized-federated",
+      "category": "federated_graph_learning",
+      "unique_chunk_count": 84
+    },
+    {
+      "source_file": "wang-2024-optimizing-age-of-information-in.pdf",
+      "total_pages": 24,
+      "pages_with_text": 24,
+      "pages_without_text": 0,
+      "chunk_count": 81,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 2,
+        "reference_like": 13
+      },
+      "paper_id": "wang-2024-optimizing-age-of-information-in",
+      "category": "federated_graph_learning",
+      "unique_chunk_count": 81
+    },
+    {
+      "source_file": "tun-2024-resource-efficient-federated-multimodal-learning.pdf",
+      "total_pages": 14,
+      "pages_with_text": 14,
+      "pages_without_text": 0,
+      "chunk_count": 67,
+      "drop_reasons": {
+        "reference_like": 12
+      },
+      "paper_id": "tun-2024-resource-efficient-federated-multimodal-learning",
+      "category": "federated_multimodal",
+      "unique_chunk_count": 67
+    },
+    {
+      "source_file": "yu-2023-multimodal-federated-learning-via-contrastive.pdf",
+      "total_pages": 16,
+      "pages_with_text": 16,
+      "pages_without_text": 0,
+      "chunk_count": 58,
+      "drop_reasons": {
+        "suspicious_unicode": 1,
+        "reference_like": 11
+      },
+      "paper_id": "yu-2023-multimodal-federated-learning-via-contrastive",
+      "category": "federated_multimodal",
+      "unique_chunk_count": 58
+    },
+    {
+      "source_file": "liang-2026-fedtaste-topology-aware-structural-transfer.pdf",
+      "total_pages": 10,
+      "pages_with_text": 10,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "too_short": 3,
+        "too_few_english_words": 3,
+        "reference_like": 12
+      },
+      "paper_id": "liang-2026-fedtaste-topology-aware-structural-transfer",
+      "category": "federated_multimodal",
+      "unique_chunk_count": 49
+    },
+    {
+      "source_file": "bao-2023-multimodal-federated-learning-with-missing.pdf",
+      "total_pages": 23,
+      "pages_with_text": 23,
+      "pages_without_text": 0,
+      "chunk_count": 90,
+      "drop_reasons": {
+        "reference_like": 9,
+        "too_few_english_words": 2,
+        "low_english_ratio": 2
+      },
+      "paper_id": "bao-2023-multimodal-federated-learning-with-missing",
+      "category": "federated_multimodal",
+      "unique_chunk_count": 90
+    },
+    {
+      "source_file": "zhang-2026-fedrot-lora-mitigating-rotational-misalignment.pdf",
+      "total_pages": 23,
+      "pages_with_text": 23,
+      "pages_without_text": 0,
+      "chunk_count": 84,
+      "drop_reasons": {
+        "too_short": 2,
+        "too_few_english_words": 3,
+        "low_english_ratio": 1,
+        "reference_like": 10
+      },
+      "paper_id": "zhang-2026-fedrot-lora-mitigating-rotational-misalignment",
+      "category": "federated_foundation_models",
+      "unique_chunk_count": 84
+    },
+    {
+      "source_file": "caldas-2018-leaf-a-benchmark-for-federated.pdf",
+      "total_pages": 9,
+      "pages_with_text": 9,
+      "pages_without_text": 0,
+      "chunk_count": 26,
+      "drop_reasons": {
+        "reference_like": 8
+      },
+      "paper_id": "caldas-2018-leaf-a-benchmark-for-federated",
+      "category": "systems_benchmarks_evaluation",
+      "unique_chunk_count": 26
+    },
+    {
+      "source_file": "he-2020-fedml-a-research-library-and.pdf",
+      "total_pages": 18,
+      "pages_with_text": 18,
+      "pages_without_text": 0,
+      "chunk_count": 49,
+      "drop_reasons": {
+        "too_few_english_words": 1,
+        "reference_like": 34
+      },
+      "paper_id": "he-2020-fedml-a-research-library-and",
+      "category": "systems_benchmarks_evaluation",
+      "unique_chunk_count": 49
+    }
+  ]
+}

@@ -1,158 +1,244 @@
+"""FL-LLM evidence-first research interface."""
+
+from __future__ import annotations
+
+import sys
+import traceback
+
 import gradio as gr
 
-from evidence_cleaning import clean_evidence_preview
+from generator_backend import GeneratorUnavailableError, OllamaGeneratorBackend
 from rag_agent import FLResearchAgent
+from ui_components import (
+    APP_CSS,
+    APP_JS,
+    BACKGROUND_HTML,
+    FOOTER_HTML,
+    HEADER_HTML,
+    HERO_HTML,
+    SEARCH_START_JS,
+    render_error,
+    render_initial,
+    render_processing,
+    render_result,
+)
 
 
-print("正在初始化 FL Research Agent，请稍候...")
-agent = FLResearchAgent()
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(errors="replace")
 
 
-def format_sources(sources: list[dict]) -> str:
-    """把检索证据整理为 Markdown。"""
-    if not sources:
-        return "未检索到可展示的论文证据。"
+print("Initializing FL-LLM with the current hybrid retriever...")
+agent = FLResearchAgent(
+    retriever_version="v3_1",
+    generator_backend="ollama",
+    generator_model_name="qwen2.5:7b-instruct-q4_K_M",
+)
+ollama_available_at_startup = (
+    isinstance(agent.generator, OllamaGeneratorBackend)
+    and agent.generator.is_available()
+)
+print(f"Ollama API available at startup: {ollama_available_at_startup}")
 
-    lines = ["### 检索来源"]
 
-    for rank, source in enumerate(sources, start=1):
-        preview = clean_evidence_preview(source["text"].replace("\n", " "))[:450]
+EXAMPLE_QUERIES = (
+    ("FedProx vs SCAFFOLD", "Compare FedProx and SCAFFOLD."),
+    ("FedBN feature shift", "How does FedBN handle feature shift?"),
+    (
+        "Model-Heterogeneous FL",
+        "What is model-heterogeneous federated learning?",
+    ),
+    (
+        "Knowledge Distillation",
+        "How is knowledge distillation used in federated learning?",
+    ),
+    ("Federated LoRA", "How can LoRA be used in federated learning?"),
+    (
+        "Personalized FL",
+        "How do personalized federated learning methods balance global and local objectives?",
+    ),
+)
 
-        lines.append(
-            f"""
-**[{rank}] {source["source_file"]}**  
-- 页码：{source["page"]}  
-- 相似度：`{source["score"]:.4f}`  
-- 选择原因：`{source.get("selection_reason", "semantic")}`  
-- 匹配算法：`{source.get("matched_algorithm", "-")}`  
-- 证据片段：{preview}...
-"""
+
+def search_research(question: str, top_k: int):
+    """Yield processing and final UI states without changing backend behavior."""
+    normalized_question = (question or "").strip()
+    if not normalized_question:
+        yield (
+            render_initial("Enter a research question first."),
+            gr.update(value="Search Evidence", interactive=True),
+        )
+        return
+
+    yield (
+        render_processing(),
+        gr.update(value="Searching...", interactive=False),
+    )
+
+    try:
+        prepared = agent.prepare_answer(
+            question=normalized_question,
+            top_k=int(top_k),
+        )
+        if prepared["evidence_status"] == "insufficient":
+            result = agent.answer_prepared(prepared)
+            yield (
+                render_result(result),
+                gr.update(value="Search Evidence", interactive=True),
+            )
+            return
+
+        yield (
+            render_result(prepared, generation_pending=True),
+            gr.update(value="Generating with 7B...", interactive=False),
         )
 
-    return "\n".join(lines)
+        try:
+            result = agent.answer_prepared(prepared)
+            output = render_result(result)
+        except GeneratorUnavailableError:
+            traceback.print_exc()
+            output = render_result(
+                prepared,
+                generation_error=(
+                    "7B local generator is unavailable. "
+                    "Please start Ollama and try again."
+                ),
+            )
+    except Exception:
+        traceback.print_exc()
+        output = render_error()
 
-
-def answer_question(question: str, top_k: int):
-    """Gradio 调用的主函数。"""
-    question = (question or "").strip()
-
-    if not question:
-        return (
-            "请输入一个联邦学习相关问题。",
-            "",
-            "",
-        )
-
-    result = agent.ask(
-        question=question,
-        top_k=int(top_k),
+    yield (
+        output,
+        gr.update(value="Search Evidence", interactive=True),
     )
 
-    status_text = (
-        "### Evidence status\n"
-        f"- 状态：`{result.get('evidence_status', 'unknown')}`\n"
-        f"- 当前索引：`{result.get('index_version', 'unknown')}`\n"
-        f"- 当前路由：`{result['route']}`"
-    )
-    source_text = format_sources(result["sources"])
-    summary_text = (
-        "### Experimental local summary\n"
-        "该回答仅由本地小模型基于检索证据生成，需以论文证据为准。\n\n"
-        f"{result['answer']}"
-    )
 
+def reset_interface():
     return (
-        status_text,
-        source_text,
-        summary_text,
+        "",
+        render_initial(),
+        gr.update(value="Search Evidence", interactive=True),
     )
+
+
+APP_THEME = gr.themes.Base(
+    primary_hue="blue",
+    secondary_hue="violet",
+    neutral_hue="slate",
+)
 
 
 with gr.Blocks(
-    title="FL-LLM Research Agent",
-    theme=gr.themes.Soft(),
+    title="FL-LLM | Evidence-First Research Assistant",
+    fill_width=True,
 ) as demo:
-    gr.Markdown(
-        """
-# FL-LLM：联邦学习 Research Agent
+    gr.HTML(BACKGROUND_HTML, container=False)
 
-基于 **FAISS 检索 + 联邦学习论文知识库 + Qwen** 的研究辅助原型。  
-系统会先判断问题类型，再检索相关论文片段，并展示回答依据。
-"""
-    )
+    with gr.Column(elem_classes="app-shell"):
+        gr.HTML(HEADER_HTML, container=False)
 
-    with gr.Row():
-        with gr.Column(scale=2):
-            question_input = gr.Textbox(
-                label="请输入联邦学习问题",
-                placeholder="例如：FedProx 为什么能够缓解 Non-IID 数据下的 client drift？",
-                lines=4,
-            )
+        with gr.Column(elem_classes="main-column"):
+            gr.HTML(HERO_HTML, container=False)
 
-            top_k_input = gr.Slider(
-                minimum=1,
-                maximum=5,
-                value=3,
-                step=1,
-                label="检索论文片段数量 Top-K",
-            )
+            with gr.Group(elem_id="search-shell"):
+                with gr.Row(elem_classes="search-inner"):
+                    question_input = gr.Textbox(
+                        placeholder="Ask a federated learning research question...",
+                        lines=2,
+                        max_lines=5,
+                        show_label=False,
+                        container=False,
+                        elem_id="research-query",
+                    )
+                    search_button = gr.Button(
+                        "Search Evidence",
+                        variant="primary",
+                        elem_id="search-button",
+                    )
 
-            with gr.Row():
-                ask_button = gr.Button(
-                    "开始分析",
-                    variant="primary",
+                with gr.Row(elem_classes="search-footer"):
+                    top_k_input = gr.Radio(
+                        choices=[3, 5],
+                        value=3,
+                        label="Evidence depth",
+                        elem_classes="depth-control",
+                    )
+                    clear_button = gr.Button(
+                        "Clear",
+                        variant="secondary",
+                        elem_id="clear-button",
+                    )
+
+            with gr.Row(elem_classes="try-row"):
+                gr.HTML(
+                    '<span class="try-label">Try asking</span>',
+                    container=False,
                 )
-                clear_button = gr.ClearButton(
-                    value="清空",
-                )
+                example_buttons = []
+                for label, _ in EXAMPLE_QUERIES:
+                    example_buttons.append(
+                        gr.Button(
+                            label,
+                            variant="secondary",
+                            size="sm",
+                            elem_classes="query-chip",
+                        )
+                    )
 
-            gr.Examples(
-                examples=[
-                    ["FedProx 为什么能够缓解 Non-IID 数据下的 client drift？"],
-                    ["FedNova 主要解决什么问题？"],
-                    ["FedBN 为什么不聚合 Batch Normalization 参数？"],
-                    ["异步联邦学习为什么可能提高吞吐量，却降低优化稳定性？"],
-                    ["联邦 LoRA 中为什么基础模型版本必须保持一致？"],
-                ],
-                inputs=question_input,
+            research_output = gr.HTML(
+                value=render_initial(),
+                elem_id="research-output",
+                container=False,
+                padding=False,
             )
 
-        with gr.Column(scale=3):
-            route_output = gr.Markdown(
-                value="### Evidence status\n等待提问。",
-            )
+        gr.HTML(FOOTER_HTML, container=False)
 
-            answer_output = gr.Markdown(
-                value="### 检索来源\n等待检索。",
-            )
+    for button, (_, query) in zip(example_buttons, EXAMPLE_QUERIES):
+        button.click(
+            fn=lambda value=query: value,
+            outputs=question_input,
+            queue=False,
+            show_progress="hidden",
+        )
 
-            source_output = gr.Markdown(
-                value="### Experimental local summary\n等待输入问题。",
-            )
-
-    ask_button.click(
-        fn=answer_question,
+    search_event = search_button.click(
+        fn=search_research,
         inputs=[question_input, top_k_input],
-        outputs=[route_output, answer_output, source_output],
+        outputs=[research_output, search_button],
+        js=SEARCH_START_JS,
+        show_progress="hidden",
+        trigger_mode="once",
+        concurrency_limit=1,
+        concurrency_id="research-search",
     )
-
     question_input.submit(
-        fn=answer_question,
+        fn=search_research,
         inputs=[question_input, top_k_input],
-        outputs=[route_output, answer_output, source_output],
+        outputs=[research_output, search_button],
+        js=SEARCH_START_JS,
+        show_progress="hidden",
+        trigger_mode="once",
+        concurrency_limit=1,
+        concurrency_id="research-search",
     )
-
-    clear_button.add(
-        [
-            question_input,
-            route_output,
-            answer_output,
-            source_output,
-        ]
+    clear_button.click(
+        fn=reset_interface,
+        outputs=[question_input, research_output, search_button],
+        cancels=[search_event],
+        queue=False,
+        show_progress="hidden",
     )
 
 
 if __name__ == "__main__":
-    demo.launch(
+    demo.queue(max_size=8, default_concurrency_limit=1).launch(
         inbrowser=True,
+        theme=APP_THEME,
+        css=APP_CSS,
+        js=APP_JS,
     )

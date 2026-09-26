@@ -4,6 +4,7 @@ faiss-cpu
 numpy
 torch
 transformers
+peft>=0.21.0
 accelerate
 sentencepiece
 gradio
